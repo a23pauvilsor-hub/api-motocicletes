@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "marca": "Honda",
+    "model": "CBR1000RR",
+    "any": 2020
+  },
+  {
+    "id": 3,
+    "marca": "Suzuki",
+    "model": "ATT3000",
+    "any": 2018
+  }
+]
